@@ -1,0 +1,47 @@
+
+
+MUTUAL FUND DATA ANALYTICS
+DAY 1 - DATA QUALITY SUMMARY
+
+1. FUND MASTER OVERVIEW
+Total Schemes: 40
+Unique Fund Houses: 10
+
+2. CATEGORY DISTRIBUTION
+Equity: 34
+Debt: 6
+
+3. SUB-CATEGORY DISTRIBUTION
+Large Cap: 14
+Mid Cap: 7
+Small Cap: 6
+Liquid: 3
+Gilt: 2
+Flexi Cap: 2
+Short Duration: 1
+Value: 1
+Index/ETF: 1
+Index: 1
+Large & Mid Cap: 1
+ELSS: 1
+
+4. RISK CATEGORY DISTRIBUTION
+Moderate: 16
+High: 8
+Very High: 6
+Low: 6
+Moderately High: 4
+
+5. DATA QUALITY VALIDATION
+Fund Master Schemes: 40
+NAV History Schemes: 40
+Missing Scheme Codes: 0
+Extra Scheme Codes: 0
+Duplicate AMFI Codes: 0
+Missing AMFI Codes: 0
+
+6. LIVE NAV INGESTION
+Total Schemes Downloaded: 6
+Total NAV Records: 20,623
+
+STATUS: DAY 1 DATA VALIDATION COMPLETED
