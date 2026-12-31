@@ -73,3 +73,16 @@ Power BI Report: `bluestock_mf.pbix`
 
 This project demonstrates end-to-end data analytics capabilities, including data preprocessing, database management, exploratory data analysis, advanced financial analytics, and business intelligence dashboard development.
 
+## Power BI Dashboard Screenshots
+
+### Dashboard 1
+![Dashboard 1](images/dashboard1.png)
+
+### Dashboard 2
+![Dashboard 2](images/dashboard2.png)
+
+### Dashboard 3
+![Dashboard 3](images/dashboard3.png)
+
+### Dashboard 4
+![Dashboard 4](images/dashboard4.png)
